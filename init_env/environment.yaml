@@ -1,0 +1,122 @@
+# =============================================================================
+# Conda Environment Configuration
+# 
+# This file defines the conda environment for reproducible research.
+# 
+# Usage:
+#   conda env create -f init_env/environment.yaml
+#   conda activate torch311
+#
+# To update an existing environment:
+#   conda env update -f init_env/environment.yaml --prune
+# =============================================================================
+
+name: torch311
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  # -------------------------------------------------------------------------
+  # Python
+  # -------------------------------------------------------------------------
+  - python=3.11
+
+  # -------------------------------------------------------------------------
+  # PyTorch Ecosystem (CUDA 12.4)
+  # -------------------------------------------------------------------------
+  - pytorch>=2.0
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4
+  - pytorch-lightning
+
+  # -------------------------------------------------------------------------
+  # Core Scientific Computing
+  # -------------------------------------------------------------------------
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+
+  # -------------------------------------------------------------------------
+  # Visualization
+  # -------------------------------------------------------------------------
+  - matplotlib
+  - seaborn
+
+  # -------------------------------------------------------------------------
+  # Jupyter
+  # -------------------------------------------------------------------------
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - notebook
+
+  # -------------------------------------------------------------------------
+  # Utilities
+  # -------------------------------------------------------------------------
+  - tqdm
+  - pyyaml
+  - pip
+
+  # -------------------------------------------------------------------------
+  # Pip Packages
+  # -------------------------------------------------------------------------
+  - pip:
+      # NLP & Transformers
+      - transformers>=4.30.0
+      - tokenizers
+      - sentencepiece
+      - datasets
+      - evaluate
+      - accelerate
+      - peft
+      - sentence-transformers
+      
+      # LLM & AI
+      - openai
+      - langchain
+      - langchain-core
+      - langchain-openai
+      - tiktoken
+      
+      # Deep Learning Utilities
+      - einops
+      - safetensors
+      - bitsandbytes
+      
+      # Experiment Tracking
+      - wandb
+      - tensorboard
+      
+      # Utilities
+      - python-dotenv
+      - omegaconf
+      - hydra-core
+      - rich
+      - typer
+      - click
+      - tenacity
+      - alive-progress
+      - nest-asyncio
+      
+      # Data Processing
+      - pyarrow
+      - openpyxl
+      - xlrd
+      
+      # Testing & Code Quality
+      - pytest
+      - pytest-cov
+      - black
+      - isort
+      - flake8
+      - pylint
+      - mypy
+      
+      # Hugging Face
+      - huggingface-hub

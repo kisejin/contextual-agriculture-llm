@@ -1,0 +1,376 @@
+{
+    "metadata": {
+      "topic": "Cây lúa - Nông nghiệp Việt Nam",
+      "description": "Synthetic Q&A pairs về cây lúa trên 5 vùng miền Việt Nam. Mỗi vùng có 2 câu hỏi cùng mục đích: Q1 có context vùng miền, Q2 không có context. Cùng chia sẻ 1 câu trả lời tốt nhất.",
+      "format": {
+        "q_with_context": "Câu hỏi kèm context_description: đoạn văn mô tả bối cảnh vùng miền, khí hậu và điều kiện canh tác",
+        "q_without_context": "Câu hỏi thuần túy, không có context vùng miền",
+        "answer": "Câu trả lời tốt nhất, giải quyết được cả 2 câu hỏi"
+      },
+      "persona_notes": "Câu hỏi được viết theo phong cách nông dân Việt Nam: ngắn gọn, dùng từ địa phương, hỏi triệu chứng cụ thể, ưu tiên hỏi làm gì hơn tại sao",
+      "regions": [
+        "Bắc",
+        "Trung",
+        "Tây Nguyên",
+        "Đông Nam Bộ",
+        "ĐBSCL"
+      ]
+    },
+    "qa_pairs": [
+      {
+        "id": "bac_01",
+        "region": "Bắc",
+        "intent": "Xử lý lúa bị rét đầu vụ đông xuân",
+        "q_with_context": {
+          "question": "Tôi ở Nam Định, đang cấy lúa đông xuân được 10 ngày thì trời rét đậm xuống còn 12°C, gió mùa đông bắc thổi mạnh. Mạ non bắt đầu héo vàng, lá cuộn lại. Tôi phải làm gì ngay bây giờ?",
+          "context_description": "Đây là vùng đồng bằng Bắc Bộ (Nam Định), nơi có 4 mùa rõ rệt và chịu ảnh hưởng trực tiếp của gió mùa Đông Bắc từ tháng 10 đến tháng 3, mang theo không khí lạnh, khô và gây ra các đợt rét đậm. Nhiệt độ mùa đông thường dao động 15–20°C nhưng có thể xuống dưới 10°C vào những đợt rét nặng. Vụ đông xuân là vụ lúa đặc trưng của miền Bắc, với mạ non rất nhạy cảm với rét hại trong giai đoạn đầu sau cấy."
+        },
+        "q_without_context": {
+          "question": "Lúa mới cấy được 10 ngày bị rét, lá cuộn vàng. Làm sao cứu?"
+        },
+        "answer": {
+          "text": "Đây là triệu chứng lúa bị rét hại — cần xử lý ngay trong 24 giờ:\n\n**Bước 1 — Giữ ấm bằng nước (làm ngay):** Dâng nước ruộng lên cao 5–7cm để che phủ phần gốc lúa. Nước đất ấm hơn không khí, giúp giữ nhiệt gốc rễ. Nếu rét cực đoan (<10°C), có thể tháo nước ấm từ nguồn khác vào.\n\n**Bước 2 — Không bón phân đạm khi đang rét:** Bón urê lúc nhiệt độ thấp làm cây càng yếu hơn, dễ bị nấm bệnh thứ phát. Chờ nhiệt độ lên trên 15°C ổn định mới bón.\n\n**Bước 3 — Phun hỗ trợ:** Khi trời ấm lên (trên 15°C), phun KH2PO4 (kali dihydrophosphate) nồng độ 0.2–0.3% giúp cây phục hồi nhanh và tăng khả năng chịu lạnh cho đợt rét tiếp.\n\n**Bước 4 — Đánh giá thiệt hại:** Sau 3–5 ngày, nếu trên 70% cây chết (lá khô hoàn toàn, gốc không còn xanh), cần giặm lại bằng mạ dự phòng. Nếu lá non vẫn còn xanh ở lõi, cây có thể tự phục hồi.\n\n**Phòng tránh cho đợt rét sau:** Theo dõi bản tin thời tiết 48 giờ — khi có cảnh báo rét đậm, chủ động dâng nước trước 1 ngày.",
+          "key_action": "Dâng nước ruộng ngay 5–7cm để giữ ấm gốc lúa",
+          "timeframe": "Làm ngay trong 24 giờ"
+        }
+      },
+      {
+        "id": "bac_02",
+        "region": "Bắc",
+        "intent": "Bón phân cho lúa vụ mùa bị vàng lá",
+        "q_with_context": {
+          "question": "Lúa vụ mùa nhà tôi ở Thái Bình 30 ngày tuổi rồi, lá già vàng từ chóp xuống, đất phù sa sông Hồng. Hôm nay trời âm u, độ ẩm cao, mưa phùn lất phất. Bón gì cho đỡ vàng không anh?",
+          "context_description": "Ruộng lúa thuộc đồng bằng Bắc Bộ (Thái Bình), trồng trên đất phù sa sông Hồng màu mỡ với độ pH 5.5–6.5. Thời điểm này trời âm u với độ ẩm duy trì ở mức 80–90%, đặc trưng mưa phùn lất phất vào tháng 1–3. Đây là vụ lúa mùa — mùa mưa phùn làm đất luôn ẩm ướt, ảnh hưởng đến khả năng hấp thu phân bón và tạo điều kiện cho nấm bệnh phát triển."
+        },
+        "q_without_context": {
+          "question": "Lúa 30 ngày lá già vàng từ ngọn. Bón gì bây giờ?"
+        },
+        "answer": {
+          "text": "Lá già vàng từ chóp xuống là dấu hiệu thiếu đạm (nitrogen) — đạm di chuyển từ lá già lên lá non khi cây thiếu.\n\n**Bón ngay:** Urê 3–4kg/công (500m²), rải đều mặt ruộng khi lá ráo nước (không bón lúc đang mưa phùn — đạm bay hơi nhanh, hiệu quả giảm 30–40%).\n\n**Lưu ý quan trọng khi trời âm u ẩm:**\n- Bón buổi sáng sớm hoặc chiều mát khi lá khô ráo\n- Tránh bón khi lá còn đọng nước — gây cháy lá\n- Độ ẩm cao + bón đạm dễ tạo điều kiện nấm bạc lá phát triển — quan sát thêm 3–5 ngày sau bón\n\n**Sau bón 7–10 ngày** nếu lá vẫn vàng: kiểm tra thêm kẽm (vàng vệt ở giữa lá, lá non bị) — bổ sung ZnSO4 nồng độ 0.2% phun qua lá.\n\n**Phân biệt nhanh:** Thiếu đạm = lá già vàng trước, lá non còn xanh. Thiếu kẽm = lá non bị trước, có vệt nâu giữa lá.",
+          "key_action": "Bón 3–4kg urê/công khi lá ráo nước, không bón lúc mưa",
+          "timeframe": "Bón ngay hôm nay hoặc sáng sớm mai"
+        }
+      },
+      {
+        "id": "trung_01",
+        "region": "Miền Trung",
+        "intent": "Lúa bị khô hạn gió Lào mùa hè",
+        "q_with_context": {
+          "question": "Tôi trồng lúa hè thu ở Nghệ An, đang giai đoạn trỗ bông thì gió Lào thổi 5 ngày liên tiếp, nhiệt độ lên 38°C, độ ẩm xuống còn 45%. Lúa bắt đầu cong lá, bông trỗ không thoát được. Cứu bằng cách nào?",
+          "context_description": "Vùng Bắc Trung Bộ (Nghệ An), nơi chịu ảnh hưởng nặng nhất của gió Lào — loại gió Tây khô nóng thổi từ tháng 4 đến tháng 8, đẩy nhiệt độ lên 35–42°C trong khi độ ẩm rớt xuống chỉ còn 40–60%, tạo ra điều kiện khô hạn cực độ đặc trưng nhất Việt Nam. Lúa hè thu đang trong giai đoạn trỗ bông — giai đoạn nhạy cảm nhất với stress nhiệt, khi hạt phấn có thể chết ở nhiệt độ trên 35°C."
+        },
+        "q_without_context": {
+          "question": "Lúa đang trỗ bông bị nắng nóng, lá cong, bông thoát không ra. Phải làm sao?"
+        },
+        "answer": {
+          "text": "Giai đoạn trỗ bông kết hợp nắng nóng + khô hạn là nguy hiểm nhất — bông không thoát được gây lép hạt hàng loạt. Cần xử lý khẩn trong 24–48 giờ:\n\n**Ưu tiên số 1 — Giữ đủ nước ruộng:** Đảm bảo mực nước 3–5cm trong ruộng. Nước bốc hơi làm mát vi khí hậu quanh bông lúa, giúp hoa nở và thụ phấn tốt hơn. Nếu thiếu nước — bơm ngay.\n\n**Phun nước lên tán lúa (nếu có điều kiện):** Phun tưới mù giờ 10–11h sáng và 14–15h chiều (đúng lúc nóng nhất) để hạ nhiệt cục bộ, giúp hạt phấn sống lâu hơn. Hạt phấn chết ở >35°C.\n\n**Phun hỗ trợ:** Pha KH2PO4 0.3% + nước phun đều tán lá vào chiều mát — tăng chống chịu stress nhiệt, hỗ trợ nuôi hạt.\n\n**Không bón đạm lúc này** — tuyệt đối tránh, làm cây càng stress hơn và dễ lép.\n\n**Đánh giá thiệt hại thực tế:** Lúa hè thu gió Lào thường bị lép 15–40% — đây là đặc điểm của vùng, không phải do canh tác sai. Vụ sau, chọn giống ngắn ngày để trỗ bông trước mùa gió Lào (trỗ trước 15/6).",
+          "key_action": "Bơm nước giữ 3–5cm trong ruộng ngay + phun KH2PO4 chiều mát",
+          "timeframe": "Xử lý trong 24–48 giờ, trước khi hoa rụng"
+        }
+      },
+      {
+        "id": "trung_02",
+        "region": "Miền Trung",
+        "intent": "Lúa bị ngập úng sau bão lũ",
+        "q_with_context": {
+          "question": "Ruộng lúa ở Quảng Nam bị ngập úng 3 ngày sau bão, nước vừa rút. Lúa 45 ngày tuổi, lá vàng ố, gốc thối nhẹ. Có cứu được không và làm gì trước?",
+          "context_description": "Ruộng lúa ở Duyên hải Nam Trung Bộ (Quảng Nam), vùng chịu tần suất bão cao nhất Việt Nam vào tháng 8–11, thường đi kèm mưa lớn và ngập úng cục bộ trên các đồng bằng nhỏ hẹp kẹp giữa núi và biển. Đất phù sa ven sông hẹp, thoát nước chậm, khiến lúa dễ bị ngập kéo dài sau bão trước khi nước rút."
+        },
+        "q_without_context": {
+          "question": "Lúa bị ngập nước 3 ngày, vừa rút, lá vàng gốc thối. Còn cứu được không?"
+        },
+        "answer": {
+          "text": "Ngập 3 ngày ở giai đoạn 45 ngày tuổi — còn cứu được nếu gốc chưa thối hoàn toàn. Làm theo thứ tự này:\n\n**Bước 1 — Kiểm tra ngay (trước khi làm gì):** Nhổ 5–10 gốc lúa ngẫu nhiên, bẻ thân — nếu bên trong còn trắng/xanh nhạt = còn sống. Nếu nâu đen toàn bộ = chết. Tỷ lệ sống >50% thì nên đầu tư cứu.\n\n**Bước 2 — Tháo nước và thông khí:** Mở hết cống thoát, không giữ nước. Gốc lúa cần oxy ngay. Đừng bơm nước vào ruộng ít nhất 5–7 ngày.\n\n**Bước 3 — Phun phục hồi (ngày 2–3 sau rút nước):** Pha phân bón lá (NPK + vi lượng, loại dạng lỏng) + KH2PO4 0.2% phun nhẹ lên lá vào buổi chiều mát. Không bón phân gốc ngay — rễ chưa hút được.\n\n**Bước 4 — Bón phân gốc (ngày 7–10):** Khi thấy lá non bắt đầu ra, bón urê 2kg/công + kali 1.5kg/công. Lượng nhỏ hơn bình thường vì rễ còn yếu.\n\n**Phòng bệnh:** Sau ngập úng hay xuất hiện bạc lá vi khuẩn và đạo ôn — quan sát 5–7 ngày, phun phòng nếu thấy triệu chứng sớm.",
+          "key_action": "Kiểm tra sống/chết trước, rồi tháo cạn nước + thông khí ngay",
+          "timeframe": "Đánh giá ngay hôm nay, phun phục hồi sau 2–3 ngày"
+        }
+      },
+      {
+        "id": "tayng_01",
+        "region": "Tây Nguyên",
+        "intent": "Lúa rẫy bị thiếu nước mùa khô",
+        "q_with_context": {
+          "question": "Tôi trồng lúa rẫy ở Đắk Lắk, tháng 2 mùa khô độ ẩm xuống 55%, đất bazan bắt đầu nứt nẻ, lúa giai đoạn làm đòng lá cuộn lại héo ngọn. Không có hệ thống tưới, chỉ có máy bơm nhỏ. Phải làm sao?",
+          "context_description": "Vùng Tây Nguyên (Đắk Lắk) với đặc trưng là đất đỏ bazan thoát nước nhanh, tầng dày 1–5m. Mùa khô từ tháng 11 đến tháng 4 kéo dài 5–6 tháng với độ ẩm chỉ còn 50–65%, đất bazan nứt nẻ sâu và cạn nước rất nhanh sau khi không có mưa. Lúa rẫy trồng trên vùng đất này cần được tưới chủ động trong toàn bộ mùa khô, đặc biệt quan trọng ở giai đoạn làm đòng."
+        },
+        "q_without_context": {
+          "question": "Lúa đang làm đòng bị thiếu nước, lá cuộn héo. Không có tưới tự động, chỉ có máy bơm nhỏ thì xử lý sao?"
+        },
+        "answer": {
+          "text": "Giai đoạn làm đòng thiếu nước là nguy hiểm nhất — bông sẽ lép nặng nếu không xử lý kịp. Với máy bơm nhỏ, ưu tiên hiệu quả tưới:\n\n**Phương án tưới ưu tiên — tưới rãnh:** Đào rãnh nhỏ giữa các hàng lúa, bơm nước chảy theo rãnh thấm vào gốc. Tiết kiệm nước hơn tưới phun 40–50%, phù hợp đất bazan thoát nhanh.\n\n**Lịch tưới tối thiểu:** 2 ngày/lần trong giai đoạn làm đòng — trỗ bông. Tưới vào chiều tối hoặc sáng sớm để giảm bốc hơi. Mỗi lần tưới đảm bảo đất ướt sâu 15–20cm.\n\n**Kiểm tra đủ nước:** Cắm tay vào đất — nếu lớp 10cm vẫn ẩm thì chưa cần tưới. Nếu đất khô cứng ở 5cm — tưới ngay.\n\n**Giữ ẩm bổ sung (nếu không đủ nước):** Phủ rơm rạ hoặc cỏ khô lên mặt đất giữa hàng lúa để giảm bốc hơi 30–40%.\n\n**Phun bổ sung:** KH2PO4 0.3% phun lên lá chiều mát — giúp cây chịu hạn tốt hơn và nuôi đòng hiệu quả dù thiếu nước nhẹ.\n\nNếu không thể tưới đủ: tập trung tưới 2–3 lần vào giai đoạn trỗ bông (quan trọng hơn giai đoạn đòng) để hạt thụ phấn được.",
+          "key_action": "Tưới rãnh ngay — đảm bảo đất ẩm 15-20cm sâu, tưới 2 ngày/lần",
+          "timeframe": "Tưới ngay hôm nay, duy trì đến khi lúa vào chắc"
+        }
+      },
+      {
+        "id": "tayng_02",
+        "region": "Tây Nguyên",
+        "intent": "Phòng ngừa sâu đục thân hại lúa",
+        "q_with_context": {
+          "question": "Lúa rẫy tôi năm ngoái bị sâu đục thân làm dảnh héo nhiều lắm. Năm nay lúa 20 ngày tuổi, tôi thấy có con bướm trắng bay ở ruộng. Có phun thuốc phòng ngay không hay chờ?",
+          "context_description": "Vùng cao nguyên Tây Nguyên với đặc điểm sương mù dày vào sáng sớm, tạo điều kiện nhiệt độ mát, độ ẩm cao — môi trường lý tưởng cho bướm sâu đục thân đẻ trứng. Người nông dân này đã có kinh nghiệm bị sâu đục thân gây thiệt hại nặng vụ trước, nên đang theo dõi chủ động ngay từ đầu vụ."
+        },
+        "q_without_context": {
+          "question": "Thấy bướm trắng bay ở ruộng lúa 20 ngày. Phun thuốc sâu ngay hay đợi?"
+        },
+        "answer": {
+          "text": "Bướm trắng bay là bướm sâu đục thân (Scirpophaga incertulas) — đang ở giai đoạn đẻ trứng. Đây là thời điểm phun phòng hiệu quả nhất, trước khi trứng nở và sâu non chui vào thân.\n\n**Phán quyết: Phun phòng ngay — không đợi.**\n\n**Cách xác định mức độ:** Ra đồng lúc 6–8h sáng (bướm hoạt động nhiều nhất), đếm bướm trong khung 1m². Nếu thấy >1 bướm/m² hoặc thấy ổ trứng hình bầu dục có lông vàng trên lá — phun ngay.\n\n**Thuốc hiệu quả:** Virtako 40WG (chlorantraniliprole + thiamethoxam) hoặc Prevathon 5SC (chlorantraniliprole) — liều theo nhãn. Đây là loại thuốc tác động lưu dẫn, sâu non chui vào thân vẫn chết.\n\n**Thời điểm phun tốt nhất:** Sáng sớm 6–8h hoặc chiều 16–18h, khi bướm đang hoạt động và đẻ trứng. Tránh phun giữa trưa.\n\n**Không phun khi:** Thấy bướm nhưng đếm dưới 0.5 con/m² và chưa thấy ổ trứng — chưa cần thiết.\n\n**Theo dõi:** Sau phun 7 ngày kiểm tra dảnh héo (lá non bị héo, kéo ra dễ dàng = sâu đã chui vào). Nếu >5% dảnh héo — phun lại lần 2.",
+          "key_action": "Phun Prevathon hoặc Virtako ngay sáng sớm khi thấy bướm nhiều",
+          "timeframe": "Phun trong 1–2 ngày khi đang thấy bướm đẻ trứng"
+        }
+      },
+      {
+        "id": "dnb_01",
+        "region": "Đông Nam Bộ",
+        "intent": "Lúa bị bệnh đạo ôn cổ bông",
+        "q_with_context": {
+          "question": "Tôi trồng lúa ở Tây Ninh, đang vụ hè thu, lúa vừa trỗ bông xong thấy cổ bông bị thắt lại, vàng rồi gãy. Bệnh này có chữa được không hay mất vụ rồi? Khí hậu mùa này mưa nhiều độ ẩm cao.",
+          "context_description": "Vùng Đông Nam Bộ (Tây Ninh) với khí hậu nhiệt đới ổn định nhất Việt Nam: nhiệt độ 25–35°C quanh năm, không có mùa lạnh. Mùa hè thu đang trong cao điểm mùa mưa (tháng 5–10) với độ ẩm 80–90%, mưa chiều đều đặn — đây là điều kiện thuận lợi nhất để bệnh đạo ôn cổ bông bùng phát sau giai đoạn trỗ."
+        },
+        "q_without_context": {
+          "question": "Cổ bông lúa bị thắt vàng gãy sau khi trỗ. Còn chữa được không?"
+        },
+        "answer": {
+          "text": "Đây là bệnh đạo ôn cổ bông (neck blast) — do nấm Pyricularia oryzae. Khi đã thấy triệu chứng gãy cổ bông, phần bông đó đã mất — không phục hồi được. Nhưng vẫn cần xử lý ngay để **ngăn lây lan sang bông chưa bị**.\n\n**Đánh giá thiệt hại nhanh:** Đi một vòng ruộng, ước tính % bông bị gãy. <20% bông bị = còn cứu được phần lớn năng suất. >50% = thiệt hại nặng.\n\n**Phun ngay lập tức — bông chưa bị:**\n- Thuốc đặc trị đạo ôn: **Beam 75WP** (tricyclazole) hoặc **Filia 525SE** (propiconazole + tricyclazole)\n- Liều: theo nhãn, phun ướt đều toàn bộ bông và lá công lá\n- Phun 2 lần: ngay hôm nay và sau 5–7 ngày\n\n**Điều kiện phun đúng:** Phun lúc chiều mát, không mưa trong 4 tiếng sau phun. Độ ẩm cao như hiện tại — phun sáng sớm trước 8h cũng tốt.\n\n**Phòng vụ sau:** Đạo ôn cổ bông bùng phát mạnh khi bón thừa đạm giai đoạn đòng + trời ẩm. Vụ tới giảm 20% lượng đạm bón đòng và phun phòng Beam trước trỗ 7 ngày khi thấy thời tiết âm u.",
+          "key_action": "Phun Beam hoặc Filia ngay hôm nay trên toàn bộ ruộng",
+          "timeframe": "Phun ngay — mỗi ngày trễ thêm 3–5% bông bị lây"
+        }
+      },
+      {
+        "id": "dnb_02",
+        "region": "Đông Nam Bộ",
+        "intent": "Lúa bị rầy nâu mật độ cao",
+        "q_with_context": {
+          "question": "Ruộng lúa ở Bình Phước 50 ngày tuổi, sáng ra thấy một vùng lúa đổ rạp, vàng cháy từ dưới lên — kiểu cháy rầy. Xung quanh vùng đó nhìn gốc thấy rầy bu đặc. Vụ này mưa nhiều, ẩm lắm. Phun ngay hay làm gì?",
+          "context_description": "Ruộng lúa ở Đông Nam Bộ (Bình Phước), đang vào cao điểm mùa mưa với độ ẩm 80–90% và nhiệt độ 25–35°C ổn định — điều kiện nhiệt ẩm kết hợp tạo môi trường bùng phát lý tưởng cho rầy nâu sinh sản và lây lan nhanh trên đồng lúa."
+        },
+        "q_without_context": {
+          "question": "Lúa 50 ngày bị cháy rầy, vùng vàng rạp có rầy bu đặc gốc. Làm gì ngay?"
+        },
+        "answer": {
+          "text": "Đây là cháy rầy (hopperburn) do rầy nâu mật độ cao — vùng đổ rạp đã chết, không cứu được. Xử lý khẩn để ngăn lan rộng:\n\n**Không phun thuốc lên vùng đã cháy** — tốn công vô ích. Tập trung bảo vệ vùng lúa xung quanh còn xanh.\n\n**Bước 1 — Tháo cạn nước ruộng ngay:** Rầy nâu sống ở gốc lúa gần mặt nước — tháo cạn làm rầy mất nơi ẩn trú, thuốc tiếp xúc dễ hơn.\n\n**Bước 2 — Phun thuốc đặc trị rầy nâu:**\n- **Chess 50WG** (pymetrozine) hoặc **Actara 25WG** (thiamethoxam) — không dùng Buprofezin nếu vùng đã có kháng thuốc\n- Phun tập trung vào gốc lúa, vùng tiếp giáp vùng cháy lan\n- Phun lúc sáng sớm 5–7h hoặc chiều 16–18h\n- Lượng nước phun đủ nhiều (>400 lít/ha) để thuốc chạm được gốc\n\n**Bước 3 — Kiểm tra sau 3 ngày:** Nếu rầy giảm 70–80% = thuốc hiệu quả. Nếu còn nhiều = đổi loại thuốc (kháng thuốc) — thử Applaud hoặcẢ Rập.\n\n**Không bón đạm ngay bây giờ** — lúa đang bị stress, bón đạm làm rầy sinh sản nhanh hơn.",
+          "key_action": "Tháo cạn nước + phun Chess/Actara vào gốc lúa vùng chưa cháy",
+          "timeframe": "Xử lý trong ngày hôm nay — rầy nhân mật độ rất nhanh"
+        }
+      },
+      {
+        "id": "dbscl_01",
+        "region": "ĐBSCL",
+        "intent": "Lúa bị mặn xâm nhập vụ đông xuân",
+        "q_with_context": {
+          "question": "Tôi làm lúa đông xuân ở Bến Tre, lúa 25 ngày tuổi thì nước mặn từ sông vào ruộng do triều cường mạnh. Đo thử thấy nồng độ muối 3 phần nghìn. Lá lúa đang vàng đầu, cháy viền. Làm sao cứu?",
+          "context_description": "Ruộng lúa ở Đồng bằng Sông Cửu Long (Bến Tre), vùng đất thấp chỉ cao 0–4m so với mực nước biển với hệ thống kênh rạch dày đặc kết nối trực tiếp ra sông. Xâm nhập mặn từ sông vào ruộng theo triều cường đang là thách thức ngày càng nghiêm trọng do biến đổi khí hậu. Đất phần lớn là phù sa kết hợp đất phèn, pH biến động 3.0–6.5."
+        },
+        "q_without_context": {
+          "question": "Lúa 25 ngày bị nước mặn vào ruộng, lá vàng đầu cháy viền. Phải làm gì?"
+        },
+        "answer": {
+          "text": "Nồng độ mặn 3‰ ở lúa 25 ngày tuổi gây độc hại — cần xử lý trong 24–48 giờ trước khi cây chết hàng loạt:\n\n**Ưu tiên số 1 — Thay nước ngọt ngay:**\n- Tìm nguồn nước ngọt (kênh nội đồng, nước mưa tích trữ, nước ngầm nếu có)\n- Bơm vào ruộng, giữ ngập 5–7cm trong 2–3 giờ, sau đó tháo ra — làm 2 lần\n- Mục tiêu: pha loãng độ mặn xuống dưới 1‰\n- Đo lại bằng máy đo độ mặn (khuyến cáo có sẵn) sau mỗi lần thay\n\n**Nếu không có nước ngọt ngay:** Tháo nước mặn ra trước, để ruộng khô 1 ngày (không có nước còn tốt hơn nước mặn 3‰), chờ nguồn nước ngọt.\n\n**Sau khi mặn xuống <1‰ — bón phục hồi:**\n- Phun phân bón lá có canxi (CaNO3 hoặc Calmax) nồng độ 0.2% để phục hồi màng tế bào\n- Bón kali 3kg/công để cây tăng khả năng chịu mặn\n- Không bón đạm trong 5 ngày đầu — rễ chưa hút được, dễ gây ngộ độc\n\n**Giám sát kênh rạch:** Theo dõi lịch triều cường địa phương — thường có lịch trước 3–5 ngày. Đóng cống sớm trước khi nước mặn vào là hiệu quả nhất.",
+          "key_action": "Thay nước ngọt 2 lần để pha loãng mặn xuống dưới 1‰",
+          "timeframe": "Bắt đầu thay nước trong 24 giờ"
+        }
+      },
+      {
+        "id": "dbscl_02",
+        "region": "ĐBSCL",
+        "intent": "Lúa bị bệnh bạc lá vi khuẩn mùa mưa",
+        "q_with_context": {
+          "question": "Lúa tôi ở Đồng Tháp vụ hè thu 55 ngày, sau trận mưa lớn kèm gió mạnh hôm qua, hôm nay thấy lá lúa bị vàng rồi khô từ chóp lá, mép lá có vệt vàng ố chạy dọc theo gân lá. Độ ẩm mấy ngày nay cao quá, trên 90%. Bệnh gì và làm sao?",
+          "context_description": "Ruộng lúa ở Đồng bằng Sông Cửu Long (Đồng Tháp), đang trong mùa mưa tháng 5–11 với độ ẩm 88–95%. Mưa lớn kèm gió mạnh thường xuyên xảy ra, tạo ra các vết thương cơ học trên lá lúa — đây là con đường lây lan chính của vi khuẩn bạc lá. Vụ hè thu là vụ dễ bị bệnh bạc lá nhất trong năm do điều kiện ẩm ướt kéo dài."
+        },
+        "q_without_context": {
+          "question": "Sau mưa gió, lá lúa vàng khô từ chóp, mép có vệt vàng dọc gân lá. Bệnh gì phun gì?"
+        },
+        "answer": {
+          "text": "Đây là bệnh bạc lá vi khuẩn (Xanthomonas oryzae pv. oryzae) — đặc trưng bởi vệt vàng chạy từ mép lá vào theo gân, chóp lá khô. Mưa + gió tạo vết thương trên lá là đường lây lan chính.\n\n**Phun kháng sinh ngay:**\n- **Starner 20WP** (oxolinic acid) hoặc **Totan 200WP** (bismerthiazol) hoặc **Kasumin 2SL** (kasugamycin)\n- Liều theo nhãn, pha đủ nước (400–500 lít/ha) phun ướt đều toàn bộ lá\n- Phun 2 lần cách nhau 5–7 ngày\n\n**Thời điểm phun:** Sáng sớm khi sương khô hoặc chiều mát sau 16h. **Không phun lúc mưa** hoặc khi sắp mưa.\n\n**Lưu ý quan trọng:**\n- Đây là bệnh vi khuẩn — thuốc trị nấm HOÀN TOÀN KHÔNG có tác dụng\n- Không bón đạm khi đang bị bệnh — tăng mức độ nặng thêm\n- Sau khi hết bệnh 10 ngày mới bón đạm bổ sung\n\n**Phòng tránh vụ sau:** Sau mưa gió mạnh — phun phòng Starner 1 lần dù chưa thấy triệu chứng. Chọn giống kháng bạc lá (OM18, OM5451) cho vùng ĐBSCL hay bị bệnh này.",
+          "key_action": "Phun Starner hoặc Totan ngay — không dùng thuốc trị nấm",
+          "timeframe": "Phun trong 24 giờ — bệnh vi khuẩn lan nhanh trong điều kiện ẩm"
+        }
+      }
+    ]
+}
+{
+  "metadata": {
+    "topic": "Cây ngô (bắp) - Nông nghiệp Việt Nam",
+    "description": "Synthetic Q&A pairs về cây ngô trên 5 vùng miền Việt Nam. Mỗi vùng có 2 câu hỏi cùng mục đích: Q1 có context_description vùng miền, Q2 không có context. Cùng chia sẻ 1 câu trả lời tốt nhất.",
+    "format": {
+      "q_with_context": "Câu hỏi kèm context_description: đoạn văn mô tả bối cảnh vùng miền, khí hậu và điều kiện canh tác",
+      "q_without_context": "Câu hỏi thuần túy, không có context vùng miền",
+      "answer": "Câu trả lời tốt nhất, giải quyết được cả 2 câu hỏi"
+    },
+    "persona_notes": "Câu hỏi được viết theo phong cách nông dân Việt Nam: ngắn gọn, dùng từ địa phương, hỏi triệu chứng cụ thể, ưu tiên hỏi làm gì hơn tại sao",
+    "regions": ["Bắc", "Trung", "Tây Nguyên", "Đông Nam Bộ", "ĐBSCL"]
+  },
+  "qa_pairs": [
+    {
+      "id": "bac_01",
+      "region": "Bắc",
+      "intent": "Ngô bị sâu đục thân mùa hè, tua đực héo",
+      "q_with_context": {
+        "question": "Ngô nhà tôi ở Phú Thọ 45 ngày tuổi, thân to khỏe nhưng hôm nay thấy 3–4 cây tua đực héo rũ, kéo ra thấy bên trong rỗng có phân sâu. Đang mùa hè nóng ẩm. Bệnh gì và làm sao?",
+        "context_description": "Đây là vùng trung du Bắc Bộ (Phú Thọ), với đặc điểm địa hình đồi bát úp, đất feralit đỏ vàng và khí hậu 4 mùa. Mùa hè nóng ẩm từ tháng 5 đến tháng 9, nhiệt độ 28–35°C, độ ẩm 80–90%, tạo điều kiện thuận lợi nhất cho sâu đục thân ngô (Ostrinia furnacalis) sinh sản và bùng phát mạnh. Cây ngô ở giai đoạn 40–50 ngày, tua đực bắt đầu xuất hiện, là thời điểm sâu non thường chui vào đục thân gây hại nặng nhất."
+      },
+      "q_without_context": {
+        "question": "Ngô 45 ngày tua đực héo rũ, bên trong rỗng có phân sâu. Là sâu gì? Phun gì?"
+      },
+      "answer": {
+        "text": "Đây là sâu đục thân ngô (Ostrinia furnacalis) — sâu non đã chui vào đục bên trong thân và tua đực. Cây bị đã tổn thương không phục hồi hoàn toàn, nhưng cần xử lý ngay để ngăn lây lan sang cây khỏe.\n\n**Bước 1 — Xử lý cây đã bị:** Nhổ bỏ các cây bị nặng (tua héo hoàn toàn), tiêu hủy xa ruộng (đốt hoặc vùi sâu). Không để sâu non tiếp tục vòng đời trong đó.\n\n**Bước 2 — Phun thuốc toàn ruộng ngay:**\n- Dùng Prevathon 5SC (chlorantraniliprole) hoặc Virtako 40WG — phun tập trung vào nõn lá, tua đực và phần thân trên\n- Pha đúng liều nhãn, phun lượng nước nhiều (400–500 lít/ha) để thuốc chảy vào nõn\n- Phun vào sáng sớm hoặc chiều mát\n\n**Bước 3 — Kiểm tra sau 5 ngày:** Nếu thấy thêm cây mới bị héo tua — phun lần 2 cách lần 1 bảy ngày.\n\n**Phòng ngừa vụ sau:** Phun phòng Prevathon lần đầu khi ngô 25–30 ngày (trước khi sâu non chui vào thân), lần 2 khi bắt đầu nhú tua đực. Không để lại gốc rạ ngô cũ trên đồng — đây là nơi nhộng trú đông.",
+        "key_action": "Phun Prevathon vào nõn lá + tua đực toàn ruộng ngay hôm nay",
+        "timeframe": "Phun trong 24 giờ — mỗi ngày trễ thêm 5–8% cây mới bị"
+      }
+    },
+    {
+      "id": "bac_02",
+      "region": "Bắc",
+      "intent": "Ngô thiếu đạm lá vàng giai đoạn sinh trưởng",
+      "q_with_context": {
+        "question": "Ngô vụ đông ở Hà Nam tôi trồng được 30 ngày, lá già phía dưới vàng từ chóp vào, dạng chữ V ngược. Đất phù sa nhưng mùa này mưa ít. Cần bón gì và lúc nào?",
+        "context_description": "Vùng đồng bằng Bắc Bộ (Hà Nam), trồng ngô vụ đông — vụ đặc trưng chỉ có ở miền Bắc, gieo từ tháng 9 đến tháng 10 sau khi thu hoạch lúa mùa. Đất phù sa sông Hồng màu mỡ pH 5.5–6.5, nhưng vụ đông thường ít mưa (mùa khô tháng 11–4), đất khô nhanh và việc hút đạm của cây bị hạn chế khi độ ẩm đất thấp. Nhiệt độ vụ đông dao động 18–28°C, thấp hơn mùa hè nên cây phát triển chậm hơn và cần quản lý dinh dưỡng chặt hơn."
+      },
+      "q_without_context": {
+        "question": "Ngô 30 ngày lá già dưới vàng hình chữ V từ chóp vào. Bón gì cho nhanh xanh lại?"
+      },
+      "answer": {
+        "text": "Vàng lá dạng chữ V ngược từ chóp lá vào là triệu chứng điển hình thiếu đạm (nitrogen) ở ngô — đạm di động, cây rút từ lá già lên nuôi lá non khi thiếu.\n\n**Bón ngay — chia 2 cách:**\n\n1. Bón gốc (hiệu quả hơn): Urê 5–6kg/sào (360m²), bón vào rãnh cách gốc 10–15cm rồi lấp đất hoặc tưới ngay sau bón. Không bón trên mặt đất khô khi không có mưa — đạm bay hơi lên tới 40%.\n\n2. Phun qua lá (hiệu quả nhanh hơn 2–3 ngày): Urê 1–1.5% (100–150g/10 lít nước) phun đều lên lá vào chiều mát. Thấy kết quả sau 4–5 ngày.\n\n**Kết hợp tưới nước:** Nếu đất đang khô, tưới ẩm trước khi bón gốc — đất ẩm giúp rễ hút đạm tốt hơn nhiều.\n\n**Lượng bón cho cả vụ:** Ngô cần 3 lần bón đạm — lúc 20 ngày (bón thúc đợt 1), 35–40 ngày (đợt 2 quan trọng nhất), 55–60 ngày trước trỗ (đợt 3). Nếu bỏ qua đợt 1 thì bón bù ngay đợt 2 với lượng tăng 20%.\n\n**Phân biệt nhanh:** Thiếu đạm = vàng lá già chữ V. Thiếu kẽm = lá non có vệt trắng vàng dọc gân. Thiếu kali = mép lá vàng rồi cháy nâu.",
+        "key_action": "Bón urê 5–6kg/sào vào rãnh cách gốc + tưới ngay",
+        "timeframe": "Bón trong hôm nay, thấy cải thiện sau 5–7 ngày"
+      }
+    },
+    {
+      "id": "trung_01",
+      "region": "Trung",
+      "intent": "Ngô bị hạn gió Lào giai đoạn trỗ cờ",
+      "q_with_context": {
+        "question": "Ngô tôi ở Hà Tĩnh đang trỗ cờ thì gió Lào thổi 4 ngày liên tục, trời 40°C, lá ngô cuộn lại như ống, bắp chưa ra mà cờ đã phun phấn. Có làm gì được không hay mất vụ?",
+        "context_description": "Vùng Bắc Trung Bộ (Hà Tĩnh), chịu ảnh hưởng nặng nề của gió Lào từ tháng 4 đến tháng 8 — loại gió Tây khô nóng đặc trưng nhất miền Trung, đẩy nhiệt độ lên 38–42°C và hạ độ ẩm xuống chỉ còn 40–55%. Giai đoạn trỗ cờ — tung phấn của ngô cực kỳ nhạy cảm với nhiệt độ cao: hạt phấn chết trên 38°C, và khi bắp chưa ra mà cờ đã tung phấn do stress nhiệt thì thụ phấn sẽ thất bại, tỷ lệ đậu hạt giảm mạnh."
+      },
+      "q_without_context": {
+        "question": "Ngô đang trỗ cờ gặp nắng nóng 40°C, lá cuộn ống, cờ phun phấn mà bắp chưa ra. Còn cứu được không?"
+      },
+      "answer": {
+        "text": "Đây là stress nhiệt giai đoạn trỗ cờ — nguy hiểm nhất vòng đời ngô vì ảnh hưởng trực tiếp đến thụ phấn. Tuy nhiên vẫn có thể giảm thiệt hại nếu xử lý ngay.\n\n**Vấn đề cốt lõi:** Hạt phấn ngô chết ở >38°C và chỉ sống 1–3 giờ sau khi tung. Nếu bắp ra muộn hơn cờ 5–7 ngày thì phấn đã chết hết trước khi râu bắp xuất hiện — tỷ lệ đậu hạt gần như bằng 0.\n\n**Hành động khẩn:**\n1. Tưới nước ngay: Tưới 2 lần/ngày (sáng sớm 5–6h và chiều 17–18h), đảm bảo đất ẩm liên tục. Nước bốc hơi hạ nhiệt vi khí hậu quanh cây 2–4°C, kéo dài thời gian sống của phấn.\n2. Phun nước lên tán: Nếu có máy bơm phun sương, phun lên toàn bộ cờ và lá vào lúc 10–11h và 14–15h — giúp hạ nhiệt trực tiếp.\n3. Phun KH2PO4 0.3% + CaCl2 0.1% vào chiều mát — hỗ trợ cây chịu nhiệt và nuôi bắp khi đậu.\n\n**Đánh giá thiệt hại thực tế:** Nếu cờ và bắp lệch nhau >7 ngày trong điều kiện này, tỷ lệ hạt lép 50–80% là bình thường — đây là đặc thù vùng có gió Lào, không phải do canh tác sai.\n\n**Vụ sau:** Chọn giống ngô chịu nhiệt ngắn ngày, điều chỉnh thời vụ gieo sớm hơn 2–3 tuần để trỗ cờ rơi vào trước đỉnh gió Lào (trước 15/5 ở Hà Tĩnh).",
+        "key_action": "Tưới nước 2 lần/ngày + phun nước lên tán lúc nóng nhất",
+        "timeframe": "Tưới ngay hôm nay — mỗi ngày không tưới là thêm 10–15% lép hạt"
+      }
+    },
+    {
+      "id": "trung_02",
+      "region": "Trung",
+      "intent": "Ngô bị bệnh đốm lá lớn sau mưa ẩm kéo dài",
+      "q_with_context": {
+        "question": "Ngô ở Quảng Ngãi 50 ngày, sau đợt mưa dài 1 tuần trời ẩm thấy lá có vết đốm dài màu xám nâu, rộng 2–3cm, chạy dọc theo gân lá. Lá già bị trước rồi lan lên. Phun thuốc gì?",
+        "context_description": "Vùng duyên hải Nam Trung Bộ (Quảng Ngãi), với đặc trưng mùa mưa tập trung vào tháng 9–12 kèm độ ẩm 85–95%. Sau các đợt mưa kéo dài liên tục, nhiệt độ hạ xuống 22–28°C kết hợp độ ẩm cao tạo ra điều kiện tối ưu cho nấm Helminthosporium turcicum gây bệnh đốm lá lớn (northern leaf blight) phát triển và lây lan nhanh từ lá già lên lá non theo chiều gió và hạt mưa bắn."
+      },
+      "q_without_context": {
+        "question": "Lá ngô 50 ngày có vết đốm dài xám nâu dọc gân lá, lá già bị trước rồi lan lên. Bệnh gì và phun gì?"
+      },
+      "answer": {
+        "text": "Đây là bệnh đốm lá lớn ngô (Northern Leaf Blight) do nấm Helminthosporium turcicum — nhận biết qua vết đốm hình elip dài 5–15cm, màu xám xanh đến nâu xám, lan từ lá già lên.\n\n**Phun thuốc trị nấm ngay:**\n- Anvil 5SC (hexaconazole) hoặc Tilt 250EC (propiconazole) hoặc Score 250EC (difenoconazole)\n- Liều theo nhãn, phun ướt đều cả 2 mặt lá\n- Phun 2 lần cách nhau 7 ngày\n- Phun lúc sáng sớm khi lá khô sương hoặc chiều sau 16h\n\n**Điều chỉnh thoát ẩm:**\n- Nếu trồng dày, tỉa bỏ lá già phía dưới (lá 1–4) để thông thoáng, giảm độ ẩm vi khí hậu\n- Không tưới phun lên lá khi trời đã ẩm\n\n**Không bón đạm khi đang bệnh** — đạm làm lá mềm, nấm xâm nhập dễ hơn và bệnh nặng thêm.\n\n**Đánh giá hiệu quả:** Sau phun lần 1 bảy ngày, vết bệnh cũ sẽ khô lại (không mở rộng thêm) và không xuất hiện vết mới trên lá non — đó là dấu hiệu thuốc đang có tác dụng.\n\n**Phòng vụ sau:** Phun phòng Anvil 1 lần khi cây 35–40 ngày nếu trời âm u ẩm kéo dài. Chọn giống kháng bệnh đốm lá (NK67, CP333, Pioneer).",
+        "key_action": "Phun Anvil hoặc Tilt đều 2 mặt lá + tỉa lá già dưới",
+        "timeframe": "Phun trong 24 giờ — bệnh nấm lan nhanh trong điều kiện ẩm"
+      }
+    },
+    {
+      "id": "tayng_01",
+      "region": "Tây Nguyên",
+      "intent": "Ngô bị thiếu nước mùa khô giai đoạn đóng hạt",
+      "q_with_context": {
+        "question": "Ngô tôi trồng ở Gia Lai 75 ngày, đang vào hạt sữa thì mùa khô về, đất bazan nứt nẻ rồi. Bắp có hạt nhưng nhỏ và lép phần đầu bắp. Tôi chỉ tưới được 1 lần/tuần bằng máy bơm. Có cải thiện được không?",
+        "context_description": "Vùng Tây Nguyên (Gia Lai) với đất đỏ bazan thoát nước rất nhanh, tầng canh tác dày nhưng giữ ẩm kém hơn đất sét. Mùa khô từ tháng 11 đến tháng 4 kéo dài 5–6 tháng với độ ẩm 50–65%, đất bazan nứt sâu chỉ sau 5–7 ngày không có mưa. Ngô vụ đông ở Tây Nguyên thường chịu áp lực hạn hán vào giai đoạn vào hạt (70–90 ngày), đây là giai đoạn nhu cầu nước cao nhất và ảnh hưởng trực tiếp đến kích thước và trọng lượng hạt."
+      },
+      "q_without_context": {
+        "question": "Ngô 75 ngày đang vào hạt, bắp có hạt nhưng lép đầu bắp. Tưới 1 lần/tuần thôi, có cứu được không?"
+      },
+      "answer": {
+        "text": "Lép đầu bắp là triệu chứng điển hình thiếu nước giai đoạn đóng hạt — phần đầu bắp ra sau cùng không được cung cấp đủ dinh dưỡng và nước. Tưới 1 lần/tuần là không đủ ở giai đoạn này, nhưng có thể cải thiện phần nào.\n\n**Tối ưu với lần tưới duy nhất trong tuần:**\n- Tưới sâu, lượng nhiều: mỗi lần tưới phải đảm bảo nước thấm sâu 30–40cm (đất bazan thoát nhanh nhưng thấm sâu được)\n- Tưới vào buổi tối hoặc sáng sớm để giảm bốc hơi 30–40%\n- Tưới vào vùng gốc, bán kính 20–25cm quanh gốc cây\n\n**Phủ gốc giữ ẩm:** Phủ rơm rạ, lá khô hoặc thân ngô cũ dày 5–8cm quanh gốc — giữ ẩm đất thêm 2–3 ngày so với không phủ.\n\n**Phun bổ sung:** KH2PO4 0.3% + kali sulfate 0.2% phun lên lá và bắp 2 lần/tuần vào chiều mát — cung cấp kali và phốt pho qua lá, hỗ trợ tích lũy tinh bột vào hạt dù thiếu nước.\n\n**Thực tế kỳ vọng:** Tưới 1 lần/tuần + phủ gốc có thể giảm lép từ 30–40% xuống còn 15–20%. Không thể đạt năng suất tối đa nhưng cải thiện đáng kể.",
+        "key_action": "Tưới sâu + phủ rơm gốc ngay + phun KH2PO4 chiều mát",
+        "timeframe": "Làm ngay hôm nay, duy trì đến khi bắp chín hoàn toàn (thêm 15–20 ngày)"
+      }
+    },
+    {
+      "id": "tayng_02",
+      "region": "Tây Nguyên",
+      "intent": "Ngô bị bệnh khô vằn (Rhizoctonia) trên đất bazan",
+      "q_with_context": {
+        "question": "Ngô 60 ngày ở Đắk Nông, bẹ lá gần gốc xuất hiện vết loang màu nâu xám hình đám mây, lan dần lên cao. Trời mới hết mưa được 3 ngày. Bệnh gì và làm sao ngăn lan?",
+        "context_description": "Vùng Tây Nguyên (Đắk Nông), đất đỏ bazan ẩm và giàu hữu cơ, cuối mùa mưa (tháng 10–11) khi độ ẩm đất vẫn còn rất cao 85–90% trong khi nhiệt độ bắt đầu dịu lại (22–28°C). Điều kiện nhiệt ẩm này là môi trường lý tưởng cho nấm Rhizoctonia solani gây bệnh khô vằn bùng phát mạnh — đặc biệt trên đất bazan giàu hữu cơ và trong vườn ngô trồng dày. Bệnh khô vằn lây lan nhanh từ gốc lên qua tiếp xúc lá với đất và từ cây sang cây."
+      },
+      "q_without_context": {
+        "question": "Bẹ lá ngô gần gốc có vết loang nâu xám hình đám mây, lan dần lên. Phun gì để ngăn?"
+      },
+      "answer": {
+        "text": "Đây là bệnh khô vằn ngô (sheath blight) do nấm Rhizoctonia solani — nhận biết rõ qua vết loang không đều, màu xám nâu có viền nâu sẫm, bắt đầu từ bẹ lá gần mặt đất rồi lan lên theo tiếp xúc.\n\n**Phun thuốc đặc trị ngay:**\n- Validacin 3SL (validamycin) hoặc Anvil 5SC (hexaconazole) hoặc Nativo 750WG (trifloxystrobin + tebuconazole)\n- Phun tập trung vào gốc cây, bẹ lá và phần thân dưới — nơi bệnh đang hoạt động\n- Phun 2 lần cách nhau 7 ngày\n\n**Giảm độ ẩm vi khí hậu:**\n- Tỉa bỏ toàn bộ lá già dưới (lá 1–4) để thông thoáng gốc\n- Không tưới vào buổi chiều tối — đất ẩm qua đêm làm nấm lây lan nhanh hơn\n- Nếu trồng dày (>6 cây/m²), tỉa bỏ cây yếu để tăng khoảng thông thoáng\n\n**Khoanh vùng lây lan:** Xử lý thuốc theo hình vòng tròn mở rộng ra ngoài vùng bị 2–3m — nấm đã lan trong đất trước khi thấy triệu chứng trên cây.\n\n**Phòng vụ sau:** Không để lại tàn dư cây ngô trên đồng; cày sâu bổ sung vôi 30–50kg/sào để điều chỉnh pH đất lên 6.0–6.5 — hạn chế nấm Rhizoctonia phát triển.",
+        "key_action": "Phun Validacin vào gốc + bẹ lá toàn ruộng + tỉa lá già dưới",
+        "timeframe": "Phun ngay hôm nay — bệnh lan gấp đôi mỗi 3 ngày trong điều kiện ẩm"
+      }
+    },
+    {
+      "id": "dnb_01",
+      "region": "Đông Nam Bộ",
+      "intent": "Ngô bị sâu keo mùa thu tấn công lá nõn",
+      "q_with_context": {
+        "question": "Ngô 25 ngày ở Đồng Nai, sáng ra thấy lá nõn bị ăn nham nhở, có phân xanh đen nhỏ trong nõn lá, nhìn thấy sâu màu nâu xám có 3 sọc vàng trên lưng. Con này là con gì? Có nguy hiểm không?",
+        "context_description": "Vùng Đông Nam Bộ (Đồng Nai), khí hậu nhiệt đới ổn định với nhiệt độ 25–35°C và độ ẩm 80–90% trong mùa mưa tháng 5–10. Đây là điều kiện khí hậu lý tưởng nhất cho sâu keo mùa thu (Spodoptera frugiperda — FAW) phát triển quanh năm. Loài sâu ngoại lai này xâm nhập vào Việt Nam từ 2019 và đặc biệt gây hại nặng ở Đông Nam Bộ và Tây Nguyên — sâu non chui vào nõn lá ngô ăn từ bên trong, gây thiệt hại 20–70% năng suất nếu không xử lý kịp."
+      },
+      "q_without_context": {
+        "question": "Lá nõn ngô 25 ngày bị ăn nham nhở, có phân xanh đen trong nõn, thấy sâu nâu xám có 3 sọc vàng trên lưng. Sâu gì và phun gì?"
+      },
+      "answer": {
+        "text": "Đây là sâu keo mùa thu (Spodoptera frugiperda — FAW) — loài sâu nguy hiểm nhất với ngô hiện nay, nhận biết qua chữ Y ngược trên đầu và 3 sọc trắng vàng trên lưng. Sâu chui vào nõn ăn từ trong ra ngoài — phải xử lý ngay vì giai đoạn 20–30 ngày là lúc phá hại nặng nhất.\n\n**Phun thuốc vào nõn lá ngay:**\n- Ưu tiên: Prevathon 5SC (chlorantraniliprole) hoặc Coragen 200SC — hiệu quả nhất với FAW\n- Thay thế: Spinetoram (Delegate 25WG) hoặc Emamectin benzoate (Map Winner 5WG)\n- Phun trực tiếp vào nõn lá — không phun mặt ngoài lá vì sâu đang ở bên trong\n- Dùng bình phun đầu nhọn hoặc tháo đầu phun để đổ thuốc vào nõn nếu sâu nhiều\n\n**Lượng nước phun:** Tối thiểu 400 lít/ha, phun chậm để thuốc đọng lại trong nõn lá.\n\n**Phun 2 lần:** Lần 1 ngay hôm nay, lần 2 sau 5–7 ngày (trứng mới nở chưa chui vào thân).\n\n**Kiểm tra hiệu quả:** Sau 3 ngày, mở nõn lá — nếu sâu đã chết hoặc không còn thấy sâu sống = thuốc hiệu quả. Nếu còn sâu sống — đổi thuốc.\n\n**Không dùng:** Cypermethrin, Deltamethrin — FAW đã kháng mạnh với nhóm pyrethroid.",
+        "key_action": "Đổ Prevathon trực tiếp vào nõn lá, không phun mặt ngoài",
+        "timeframe": "Xử lý ngay hôm nay — sâu FAW tăng gấp đôi kích thước mỗi 2 ngày"
+      }
+    },
+    {
+      "id": "dnb_02",
+      "region": "Đông Nam Bộ",
+      "intent": "Ngô bị thiếu kali lá mép cháy vàng",
+      "q_with_context": {
+        "question": "Ngô 55 ngày ở Bình Dương, mép lá già cháy vàng rồi nâu từ chóp vào, trông giống bị khô nắng nhưng trời không nắng hơn bình thường. Đất xám vùng này. Bón gì cho hết?",
+        "context_description": "Vùng Đông Nam Bộ (Bình Dương), trồng trên đất xám phù sa cổ (bazan phong hóa) với đặc điểm nghèo kali tự nhiên, pH 4.5–6.5 và khả năng giữ dinh dưỡng kém hơn đất phù sa hay bazan. Mùa khô Đông Nam Bộ kéo dài tháng 11–4, đất xám thoát nước nhanh và kali dễ bị rửa trôi theo nước tưới. Ngô giai đoạn 50–60 ngày có nhu cầu kali cao nhất để nuôi bắp và tăng khả năng chống đổ ngã, đây là thời điểm thiếu kali biểu hiện rõ nhất."
+      },
+      "q_without_context": {
+        "question": "Ngô 55 ngày mép lá già cháy vàng rồi nâu từ chóp vào, trông như bị khô nhưng không phải. Bón gì?"
+      },
+      "answer": {
+        "text": "Mép lá cháy vàng rồi nâu từ chóp vào trong khi gân lá còn xanh là triệu chứng điển hình thiếu kali (potassium) ở ngô — khác với thiếu đạm (chữ V từ chóp) và thiếu magie (vàng giữa gân xanh).\n\n**Bón kali ngay:**\n- KCl (kali clorua) 3–4kg/sào hoặc K2SO4 (kali sulfate) 4–5kg/sào — K2SO4 nhẹ hơn với đất chua\n- Bón vào rãnh cách gốc 10–15cm, lấp đất rồi tưới ngay\n- Không bón trên mặt đất khô — kali cần nước để di chuyển vào rễ\n\n**Phun qua lá (kết quả nhanh hơn 2–3 ngày):** KH2PO4 0.3% + K2SO4 0.2% phun đều 2 mặt lá vào chiều mát — thấy lá non xanh hơn sau 4–5 ngày.\n\n**Điều chỉnh pH nếu cần:** Đất chua dưới pH 5.5 làm rễ hút kali kém dù bón đủ — bổ sung vôi bột 20–30kg/sào nếu đất xám đang chua. Hiệu quả rõ từ vụ sau.\n\n**Phân biệt nhanh 3 loại thiếu dinh dưỡng hay nhầm:**\n- Thiếu kali: Mép lá cháy từ chóp vào, gân còn xanh, lá già bị trước\n- Thiếu đạm: Lá vàng hình chữ V từ chóp, cả lá vàng đều\n- Thiếu magie: Vàng giữa lá theo từng dải, gân vẫn xanh đậm",
+        "key_action": "Bón KCl 3–4kg/sào vào rãnh gốc + tưới ngay",
+        "timeframe": "Bón hôm nay, thấy cải thiện sau 5–7 ngày"
+      }
+    },
+    {
+      "id": "dbscl_01",
+      "region": "ĐBSCL",
+      "intent": "Ngô bị úng rễ trên đất phèn vùng trũng",
+      "q_with_context": {
+        "question": "Tôi trồng ngô ở Đồng Tháp vùng đất trũng, mưa lớn 2 ngày trước bị ngập nhẹ khoảng 10cm trong 1 ngày. Hôm nay lá ngô 20 ngày tuổi héo rũ dù trời không nắng, nhổ lên thấy rễ màu nâu đen, mùi chua. Còn cứu không?",
+        "context_description": "Vùng Đồng bằng Sông Cửu Long (Đồng Tháp), đồng bằng thấp phẳng chỉ cao 0–4m, với đất phèn (acid sulfate) chiếm 40% diện tích, đặc trưng vùng Đồng Tháp Mười. Đất phèn có pH 3.0–4.5, giàu nhôm và sắt hòa tan độc hại với rễ cây. Khi bị ngập nước, đất phèn giải phóng nhôm (Al³⁺) và sắt (Fe²⁺) gây ngộ độc rễ rất nhanh — ngô là cây rất nhạy cảm với ngập úng và ngộ độc phèn, rễ có thể chết chỉ sau 24–48 giờ ngập trong điều kiện đất phèn."
+      },
+      "q_without_context": {
+        "question": "Ngô 20 ngày bị ngập 1 ngày, hôm nay lá héo dù không nắng, rễ nâu đen mùi chua. Còn cứu được không?"
+      },
+      "answer": {
+        "text": "Rễ nâu đen mùi chua sau ngập là dấu hiệu thối rễ kết hợp ngộ độc phèn — tình huống nghiêm trọng, đặc biệt trên đất phèn. Cần đánh giá trước khi quyết định có đầu tư cứu hay không.\n\n**Đánh giá sống còn (làm ngay trước mọi thứ):**\nNhổ 10 cây ngẫu nhiên trên ruộng, kiểm tra phần thân ngay trên mặt đất (vùng đốt sinh trưởng). Nếu đốt sinh trưởng còn cứng, màu xanh trắng = cây còn sống. Nếu đốt mềm, nâu đen = cây đã chết. Tỷ lệ sống >40% → đáng cứu. Dưới 40% → trồng lại tiết kiệm hơn.\n\n**Nếu quyết định cứu:**\n1. Thoát nước triệt để ngay — đào rãnh thoát, bơm nếu cần. Không để đất ẩm ướt quá 70%.\n2. Bón vôi bột 30–40kg/sào lên mặt đất xung quanh gốc — trung hòa phèn, giải phóng rễ khỏi ngộ độc nhôm.\n3. Phun phân bón lá có canxi + bo (CaB) nồng độ 0.2% sau 2 ngày — kích thích ra rễ mới.\n4. Bón lân nung chảy 5kg/sào sau 5 ngày — lân giúp rễ non phục hồi.\n\n**Không bón đạm trong 7 ngày đầu** — rễ chưa hút được, đạm còn dư gây độc thêm.\n\n**Phòng ngừa:** Lên luống cao 25–30cm trước khi trồng ngô trên đất trũng phèn — đây là biện pháp quan trọng nhất.",
+        "key_action": "Thoát nước ngay + bón vôi 30–40kg/sào để trung hòa phèn",
+        "timeframe": "Làm trong 24 giờ — sau 48 giờ không xử lý, rễ mới không ra được"
+      }
+    },
+    {
+      "id": "dbscl_02",
+      "region": "ĐBSCL",
+      "intent": "Ngô bị bắp nhỏ không đậu hạt đều do thụ phấn kém",
+      "q_with_context": {
+        "question": "Tôi trồng ngô ở Vĩnh Long, thu hoạch thấy bắp nhỏ, hạt thưa không đều, nhiều hàng trống ở giữa bắp. Năm nay lúc ngô trỗ cờ trời mưa liên tục cả tuần. Nguyên nhân và vụ sau khắc phục sao?",
+        "context_description": "Vùng Đồng bằng Sông Cửu Long (Vĩnh Long), mùa mưa tháng 5–11 với độ ẩm 88–95% và mưa chiều đều đặn. Khi mưa kéo dài liên tục trong giai đoạn ngô trỗ cờ — tung phấn, hạt phấn bị nước mưa rửa trôi hoặc bị ướt mất khả năng nảy mầm trước khi thụ phấn cho râu bắp. ĐBSCL ít bị hạn nhưng lại gặp vấn đề ngược: mưa quá nhiều trong giai đoạn quan trọng làm thụ phấn thất bại, đặc biệt trong những năm La Niña mưa nhiều hơn bình thường."
+      },
+      "q_without_context": {
+        "question": "Bắp ngô nhỏ, hạt thưa, nhiều hàng trống giữa bắp. Lúc trỗ cờ trời mưa cả tuần. Sao vậy và vụ sau làm gì?"
+      },
+      "answer": {
+        "text": "Bắp hạt thưa, hàng trống là do thụ phấn không đầy đủ — mưa liên tục trong giai đoạn trỗ cờ rửa trôi hoặc làm ướt hạt phấn, râu bắp không nhận được đủ phấn để đậu hạt toàn bộ.\n\n**Giải thích cơ chế:** Hạt phấn ngô chỉ sống 4–6 giờ sau khi tung, bị nước làm mất hoạt tính ngay lập tức. Râu bắp ra sau cờ 3–5 ngày — nếu suốt thời gian đó trời mưa liên tục thì thụ phấn thất bại là không tránh khỏi.\n\n**Vụ sau — 3 giải pháp thực tế:**\n\n1. Điều chỉnh thời vụ: Gieo sớm hơn 2–3 tuần để giai đoạn trỗ cờ rơi vào cuối mùa khô hoặc đầu mùa mưa khi chưa mưa liên tục. Ở ĐBSCL, gieo tháng 11–12 để trỗ vào tháng 2–3 (mùa khô) cho kết quả tốt nhất.\n\n2. Thụ phấn bổ sung thủ công: Khi trời mưa nhiều ngày, vào sáng sớm (6–8h sau cơn mưa đêm đã tạnh) dùng túi nilon bao đầu cờ hứng phấn, rồi rũ nhẹ lên râu bắp của hàng xung quanh. Làm 2–3 ngày liên tiếp.\n\n3. Chọn giống chống chịu mưa: Một số giống ngô lai như NK7328, CP999 có thời gian tung phấn dài hơn (7–10 ngày thay vì 5 ngày), tăng xác suất có ngày nắng để thụ phấn.\n\n**Không có cách cứu bắp đã lỡ** — vụ này chấp nhận năng suất thấp hơn, tập trung cho vụ sau.",
+        "key_action": "Điều chỉnh thời vụ gieo tháng 11–12 để trỗ vào mùa khô",
+        "timeframe": "Áp dụng từ vụ tới — vụ này chỉ ghi chú để rút kinh nghiệm"
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+# =============================================================================
+# Main Configuration File
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Project Settings
+# -----------------------------------------------------------------------------
+project:
+  name: "contextual_vlm"
+  seed: 42
+  debug: false
+
+# -----------------------------------------------------------------------------
+# Model Settings
+# -----------------------------------------------------------------------------
+model:
+  provider: "vllm" # vllm, hf, azure, openai
+  name: "Qwen/Qwen3-VL-2B-Instruct"
+  name_config: "Qwen/Qwen3-VL-2B-Instruct"
+  pretrained: null
+  hidden_size: 768
+  num_layers: 12
+  num_attention_heads: 12
+  dropout: 0.1
+  mode: "inference" # training, inference, train_infer
+
+# -----------------------------------------------------------------------------
+# Training Settings
+# -----------------------------------------------------------------------------
+training:
+  batch_size: 32
+  learning_rate: 1.0e-4
+  weight_decay: 0.01
+  num_epochs: 10
+  warmup_steps: 500
+  gradient_accumulation_steps: 1
+  max_grad_norm: 1.0
+  
+  # Device settings
+  device: "cuda"  # "cuda" or "cpu"
+  num_workers: 4
+  pin_memory: true
+  
+  # Mixed precision
+  fp16: false
+  bf16: true
+
+
+# -----------------------------------------------------------------------------
+# Inference Settings
+# -----------------------------------------------------------------------------
+
+
+
+
+# -----------------------------------------------------------------------------
+# Model Settings
+# -----------------------------------------------------------------------------
+openai_model_configs:
+  max_tokens: 5000
+  temperature: 0.35
+  top_p: 0.9
+  # top_k: 40
+  # repetition_penalty: 1.0
+  # presence_penalty: 2.0
+  # out_seq_length: 32768
+  # logprobs: true
+  # top_logprobs: 1
+
+hf_model_configs:
+  max_new_tokens: 7000
+  # temperature: 0.7
+  # top_p: 0.8
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  repetition_penalty: 1.0
+  min_p: 0.0
+  do_sample: true
+  # out_seq_length: 32768
+
+
+# -----------------------------------------------------------------------------
+# Data Settings
+# -----------------------------------------------------------------------------
+data:
+  name: "MIRAGE-Benchmark/MIRAGE"
+  config: "my_mirage" # MMST_Standard, MMST_Contextual, MMMT_Direct, MMMT_Decomp
+  split: "test"
+  train_path: "./assets/train.csv"
+  val_path: "./assets/val.csv"
+  test_path: "./assets/test.csv"
+  max_length: 1024
+  num_size: -1 # -1 for all 
+  cache_dir: "/mnt/data/thuantq/projects/benchmark_agriculture/data"
+  option: "meteor_vis_text"
+  system_prompt_single_turn: |
+    You are an agricultural expert. Given the image(s) and question, provide a clear and accurate answer.
+
+    Rules:
+    - Respond shortly and concisely.
+    - Be specific and evidence-based.
+    - Reference visual details from the image when relevant.
+    - Do not add disclaimers, or unnecessary context.
+
+# -----------------------------------------------------------------------------
+# Output Settings
+# -----------------------------------------------------------------------------
+output:
+  save_dir: "./results/results_meteor_vis_text"
+  save_file: "llm_response.jsonl"
+  checkpoint_dir: "checkpoints"
+  log_dir: "analysis"
+  save_every: 1000
+  eval_every: 500
+  log_every: 100
+  find_tokens_attribute: false
+  top_k_tokens: 8
+
+# -----------------------------------------------------------------------------
+# Logging Settings
+# -----------------------------------------------------------------------------
+logging:
+  use_wandb: true
+  wandb_project: "benchmark_agriculture"
+  wandb_name: "benchmark_agriculture_meteor_vis_text"
+  wandb_entity: "research2ti"
+  wandb_mode: "online"
+  use_tensorboard: false
